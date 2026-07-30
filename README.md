@@ -39,24 +39,6 @@ The project combines elegant UI, smooth animations, multilingual support, and ri
 
 ---
 
-# 🖼️ Screenshots
-
-> Add screenshots here
-
-```
-public/screenshots/
-```
-
-Example:
-
-```
-Home
-Teams
-Drivers
-Circuits
-```
-
----
 
 # 🛠 Tech Stack
 
