@@ -1,98 +1,183 @@
-# GRID / 26 — сайт о Формуле 1 (красно-белая тема, под ваши фото)
+<div align="center">
 
-Проект на **React + TypeScript + Vite**. Никакого WebGL/Three.js — раньше
-он был причиной подтормаживания, теперь сайт лёгкий: только CSS-анимации
-(появление при скролле, счётчики, ховеры, бегущая строка спонсоров).
+<img src="public/photos/logo.png" width="170"/>
 
-## Запуск
+# GRID/26
+
+### Modern Formula 1 Encyclopedia
+
+An interactive Formula 1 website built with **React**, **TypeScript**, and **Vite** featuring teams, drivers, circuits, trophies, sponsors, and the evolution of Formula 1.
+
+![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+</div>
+
+---
+
+# 📖 About
+
+GRID/26 is a modern Formula 1 encyclopedia designed to provide an immersive experience for motorsport enthusiasts.
+
+The project combines elegant UI, smooth animations, multilingual support, and rich information about Formula 1 history.
+
+---
+
+# ✨ Features
+
+- 🏎️ Formula 1 Teams
+- 👨‍✈️ Driver Profiles
+- 🏁 Race Circuits
+- 🏆 Championship Trophies
+- 📈 Evolution Timeline
+- 💰 Sponsors
+- 🌍 Multilingual (English • Russian • Uzbek)
+- 📱 Fully Responsive
+- ⚡ Fast Vite Build
+- 🎨 Modern UI & Animations
+
+---
+
+# 🖼️ Screenshots
+
+> Add screenshots here
+
+```
+public/screenshots/
+```
+
+Example:
+
+```
+Home
+Teams
+Drivers
+Circuits
+```
+
+---
+
+# 🛠 Tech Stack
+
+| Technology | Description |
+|------------|-------------|
+| React | UI Library |
+| TypeScript | Type Safety |
+| Vite | Build Tool |
+| CSS3 | Styling |
+| React Hooks | State Management |
+| Lucide React | Icons |
+| React Three Fiber | 3D Trophy |
+
+---
+
+# 🚀 Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/grid26.git
+```
+
+Go to the project
+
+```bash
+cd grid26
+```
+
+Install dependencies
 
 ```bash
 npm install
+```
+
+Run development server
+
+```bash
 npm run dev
 ```
 
+Build production version
+
 ```bash
 npm run build
+```
+
+Preview build
+
+```bash
 npm run preview
 ```
 
-## Что изменилось в этой версии
+---
 
-- **Убрал 3D полностью** (three.js, react-three-fiber, drei — удалены из
-  `package.json`). Это и было основным источником тормозов: несколько
-  одновременных WebGL-канвасов с отражающим полом на странице — тяжело
-  для GPU. Теперь у сайта нет ни одного `<canvas>`.
-- **Цвета — красный и белый**, светлая современная тема вместо чёрной.
-- **Шрифт** — добавил Inter для основного текста (более современный,
-  нейтральный UI-шрифт), Oswald остался для крупных заголовков-«плашек»,
-  JetBrains Mono — для лейблов и данных.
-- **Языковой переключатель переделан** — теперь это выпадающее меню
-  (флаг + код языка → клик → список с полными названиями и галочкой),
-  а не три мелкие кнопки подряд. Компонент: `LanguageSwitcher.tsx`.
-- **Карта трасс — плоская**: вместо 3D-облёта трека — чистая 2D-схема,
-  линия трассы прорисовывается анимацией при выборе точки на карте.
-- **Все фото — ваши, с готовыми путями** (см. ниже и `public/README.md`).
-
-## Куда класть фотографии
-
-Полный список путей и точных имён файлов — в `public/README.md`. Коротко:
-
-| Что | Путь |
-|---|---|
-| Фото пилота | `public/photos/drivers/{id}.jpg` (например `norris.jpg`) |
-| Фото болида команды | `public/photos/cars/{id}.jpg` (например `redbull.jpg`) |
-| Фото трофея | `public/photos/trophy.jpg` |
-
-Все `{id}` — это идентификаторы из `src/data/drivers.ts` и
-`src/data/teams.ts` (например `hamilton`, `verstappen`, `ferrari`,
-`redbull`). Полный список продублирован в `public/README.md`.
-
-Пока фото нет (или указано неверное имя файла) — компонент показывает
-аккуратную заглушку с номером/инициалами/названием команды и подсказкой,
-по какому пути он ждёт файл. Ничего не «ломается», можно добавлять
-фотографии постепенно, по одной.
-
-Компоненты, которые это показывают: `DriverPhoto.tsx`, `CarPhoto.tsx`,
-`TrophyPhoto.tsx` — если нужно поменять расширение файла (`.png` вместо
-`.jpg`) или логику заглушки, правьте их.
-
-## Про сами фотографии — где их взять
-
-Я не подставляю в проект реальные фотографии пилотов сам (это фото
-конкретных живых людей, я их не создаю и не размещаю). Вам нужно взять
-фотографии, на использование которых у вас есть право — например, из
-пресс-китов команд/FIA с указанием источника, ваши собственные снимки,
-или изображения с лицензией, разрешающей такое использование (учитывайте
-условия лицензии, включая некоммерческое использование, если сайт не
-коммерческий).
-
-## Структура проекта
+# 📂 Project Structure
 
 ```
-public/
-  photos/
-    drivers/    — сюда фото пилотов
-    cars/       — сюда фото болидов
-    trophy.jpg  — фото трофея
-src/
-  data/         — команды, пилоты, чемпионы по годам, легенды, трассы, спонсоры
-  i18n/         — переводы (ru/uz/en) и языковой контекст
-  components/   — все секции сайта, включая DriverPhoto/CarPhoto/TrophyPhoto
-                  и новый LanguageSwitcher
-  styles/       — global.css (красно-белая тема, все анимации)
+src
+│
+├── components
+├── data
+├── i18n
+├── pages
+├── assets
+├── styles
+└── App.tsx
+
+public
+│
+├── photos
+│   ├── cars
+│   ├── drivers
+│   ├── logo.png
+│   └── trophy.glb
+│
+└── favicon.ico
 ```
 
-## Данные
+---
 
-- Составы команд и пилотов актуальны на середину сезона 2026 года.
-- Список чемпионов мира 1950–2025 составлен по открытым историческим данным.
-- Это фан-проект, не официальный сайт FIA или Formula 1.
+# 🌐 Languages
 
-## Производительность
+- 🇬🇧 English
+- 🇷🇺 Russian
+- 🇺🇿 Uzbek
 
-Теперь на странице нет WebGL вообще — только изображения (`<img loading="lazy">`)
-и лёгкие CSS-анимации/переходы, которые GPU почти не нагружают. Если всё
-ещё будет казаться, что тормозит после того как вы добавите свои фото —
-скорее всего дело в размере самих файлов (сожмите фото до разумного веса,
-на глаз до ~200–400 КБ на изображение достаточно для веба).
-# fia-react
+---
+
+# 📌 Future Improvements
+
+- Live Formula 1 standings
+- Driver statistics
+- Constructor standings
+- Race calendar
+- Search functionality
+- Dark / Light theme
+- Interactive 3D circuit viewer
+
+---
+
+# 👨‍💻 Developer
+
+**Diyorbek Xojimurodov**
+
+Full Stack Developer
+
+GitHub
+
+https://github.com/XojimurodovDiyorbek
+
+---
+
+# ⭐ Support
+
+If you enjoyed this project, consider giving it a ⭐ on GitHub.
+
+---
+
+<div align="center">
+
+Made with ❤️ for Formula 1 fans.
+
+</div>
