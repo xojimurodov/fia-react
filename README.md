@@ -59,13 +59,13 @@ The project combines elegant UI, smooth animations, multilingual support, and ri
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/grid26.git
+git clone https://github.com/YOUR_USERNAME/fia-react.git
 ```
 
 Go to the project
 
 ```bash
-cd grid26
+cd fia-react
 ```
 
 Install dependencies
@@ -148,7 +148,7 @@ Full Stack Developer
 
 GitHub
 
-https://github.com/XojimurodovDiyorbek
+https://github.com/xojimurodov
 
 ---
 

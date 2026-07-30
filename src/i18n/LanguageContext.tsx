@@ -4,7 +4,7 @@ import { Lang, translations } from "./translations";
 interface LanguageContextValue {
   lang: Lang;
   setLang: (l: Lang) => void;
-  t: (typeof translations)["ru"];
+  t: (typeof translations)[Lang];
 }
 
 const LanguageContext = createContext<LanguageContextValue | null>(null);
